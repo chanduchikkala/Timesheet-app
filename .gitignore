@@ -1,0 +1,60 @@
+# PHP Dependencies - very large folder, not needed on GitHub
+/vendor
+
+# Environment file - contains your DB password - NEVER push this
+.env
+
+# Laravel compiled/cache files
+/public/hot
+/public/storage
+/storage/*.key
+/bootstrap/cache/*.php
+
+# Cache and test files
+/.phpunit.cache
+/.phpunit.result.cache
+
+# Node modules
+/node_modules
+
+# Windows OS files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Mac OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE files - VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# IDE files - PhpStorm
+.idea
+
+# Laravel specific
+*.lock
+!composer.lock
+/public/mix-manifest.json
+/public/js/
+/public/css/
+
+# Log files
+*.log
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Compiled views
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# Sessions
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+
+# Cache
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
